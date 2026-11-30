@@ -3711,6 +3711,7 @@ B43A96Arista Networks
 845029Arista Networks
 E0B613Arista Networks
 BC1409Arista Networks
+786C77Arista Networks
 C06911Arista Networks
 D4AFF7Arista Networks
 C0D682Arista Networks
@@ -3739,6 +3740,7 @@ D806F3Arista Networks
 785F6CArista Networks
 B858FFArista Networks
 1C8C6EArista Networks
+E09C05Arista Networks
 C82691Arista Networks, Inc.
 78D66FAristocrat Technologies Australia Pty. Ltd.
 00062EAristos Logic Corp.
@@ -9189,6 +9191,7 @@ C8A40DCooler Master Technology Inc
 00266FCoordiwise Technology Corp.
 1C9F4ECOOSEA GROUP (HK) COMPANY LIMITED
 D83EEFCOOSEA GROUP (HK) COMPANY LIMITED
+E8F043COOSEA GROUP (HK) COMPANY LIMITED
 00261DCOP SECURITY SYSTEM CORP.
 000ED5COPAN Systems Inc.
 50206BCopeland - Transportation Solutions ApS
@@ -10535,6 +10538,7 @@ D0738EDONG OH PRECISION CO., LTD.
 3C792BDongguan Auklink TechnologyCo.,Ltd
 6C0DE1Dongguan Cannice Precision Manufacturing Co., Ltd.
 F0BE25Dongguan Cannice Precision Manufacturing Co., Ltd.
+AC9BBCDongguan Edifier Esports Technology Co.,Ltd.
 0C73BEDongguan Haimai Electronie Technology Co.,Ltd
 7484E1Dongguan Haoyuan Electronics Co.,Ltd
 1C5216DONGGUAN HELE ELECTRONICS CO., LTD
@@ -10546,6 +10550,7 @@ F4B62DDongguan Huayin Electronic Technology Co., Ltd.
 0C5427Dongguan Huayin Electronic Technology Co., Ltd.
 A4C139Dongguan Huayin Electronic Technology Co., Ltd.
 189C2CDongguan Huayin Electronic Technology Co., Ltd.
+703C07Dongguan Huayin Electronic Technology Co., Ltd.
 D43AE9DONGGUAN ipt INDUSTRIAL CO., LTD
 88B8D0Dongguan Koppo Electronic Co.,Ltd
 7CC95EDongguan Liesheng Electronic Co., Ltd.
@@ -11007,6 +11012,7 @@ B4E7B3Edifier International
 646876Edifier International
 0CAEBDEdifier International
 58F658Edifier International
+18A6A4Edifier International
 CC14BCEdifier International
 FCE806Edifier International
 5CC6E9Edifier International
@@ -12433,6 +12439,7 @@ D854A2Extreme Networks, Inc.
 B027CFExtreme Networks, Inc.
 8C497AExtreme Networks, Inc.
 E4DBAEExtreme Networks, Inc.
+A0C68FExtreme Networks, Inc.
 885BDDExtreme Networks, Inc.
 206C8AExtreme Networks, Inc.
 4018B1Extreme Networks, Inc.
@@ -12455,6 +12462,7 @@ E4FD8CExtreme Networks, Inc.
 14BAA2Extreme Networks, Inc.
 DC39FDExtreme Networks, Inc.
 64CBA0Extreme Networks, Inc.
+C8040CExtreme Networks, Inc.
 C413E2Extreme Networks, Inc.
 C8675EExtreme Networks, Inc.
 00DCB2Extreme Networks, Inc.
@@ -13376,6 +13384,7 @@ CCB3F8FUJITSU ISOTEC LIMITED
 34FE9EFujitsu Limited
 E817FCFujitsu Limited
 60D51BFujitsu Limited
+18797CFujitsu Limited
 68847EFUJITSU LIMITED
 A8B2DAFUJITSU LIMITED
 B0ACFAFUJITSU LIMITED
@@ -15476,6 +15485,8 @@ ECB293Hewlett Packard Enterprise
 EC33CCHewlett Packard Enterprise
 B0A5B3Hewlett Packard Enterprise
 047179Hewlett Packard Enterprise
+D4E071Hewlett Packard Enterprise
+D85CFEHewlett Packard Enterprise
 ECEBB8Hewlett Packard Enterprise
 3817C3Hewlett Packard Enterprise
 040973Hewlett Packard Enterprise
@@ -17227,6 +17238,9 @@ C4550DHUAWEI TECHNOLOGIES CO.,LTD
 4C48D4HUAWEI TECHNOLOGIES CO.,LTD
 8025D2HUAWEI TECHNOLOGIES CO.,LTD
 98C063HUAWEI TECHNOLOGIES CO.,LTD
+3CEF11HUAWEI TECHNOLOGIES CO.,LTD
+10AC64HUAWEI TECHNOLOGIES CO.,LTD
+AC8B32HUAWEI TECHNOLOGIES CO.,LTD
 2831F8HUAWEI TECHNOLOGIES CO.,LTD
 C4AA99HUAWEI TECHNOLOGIES CO.,LTD
 BC1896HUAWEI TECHNOLOGIES CO.,LTD
@@ -17528,6 +17542,8 @@ F05D88HUAWEI TECHNOLOGIES CO.,LTD
 4C631BHUAWEI TECHNOLOGIES CO.,LTD
 789F5BHUAWEI TECHNOLOGIES CO.,LTD
 D81EA8HUAWEI TECHNOLOGIES CO.,LTD
+A07CE4HUAWEI TECHNOLOGIES CO.,LTD
+4CAF8EHUAWEI TECHNOLOGIES CO.,LTD
 087073HUAWEI TECHNOLOGIES CO.,LTD
 989F1EHUAWEI TECHNOLOGIES CO.,LTD
 944788HUAWEI TECHNOLOGIES CO.,LTD
@@ -17778,6 +17794,9 @@ D47327HUAWEI TECHNOLOGIES CO.,LTD
 0CB7ECHUAWEI TECHNOLOGIES CO.,LTD
 A43828HUAWEI TECHNOLOGIES CO.,LTD
 28A9AEHUAWEI TECHNOLOGIES CO.,LTD
+581F8EHUAWEI TECHNOLOGIES CO.,LTD
+D8EBA7HUAWEI TECHNOLOGIES CO.,LTD
+A4CBF6HUAWEI TECHNOLOGIES CO.,LTD
 D094CFHUAWEI TECHNOLOGIES CO.,LTD
 542259HUAWEI TECHNOLOGIES CO.,LTD
 041471HUAWEI TECHNOLOGIES CO.,LTD
@@ -18061,6 +18080,7 @@ B4D1F6HUAWEI TECHNOLOGIES CO.,LTD
 60BBEBHUAWEI TECHNOLOGIES CO.,LTD
 8C054DHUAWEI TECHNOLOGIES CO.,LTD
 80FF60HUAWEI TECHNOLOGIES CO.,LTD
+E4DB52HUAWEI TECHNOLOGIES CO.,LTD
 00F952HUAWEI TECHNOLOGIES CO.,LTD
 2C15D9HUAWEI TECHNOLOGIES CO.,LTD
 D4A923HUAWEI TECHNOLOGIES CO.,LTD
@@ -18364,6 +18384,7 @@ E407B4HUAWEI TECHNOLOGIES CO.,LTD
 E4C1D8HUAWEI TECHNOLOGIES CO.,LTD
 04958EHUAWEI TECHNOLOGIES CO.,LTD
 D43F38HUAWEI TECHNOLOGIES CO.,LTD
+BC901CHUAWEI TECHNOLOGIES CO.,LTD
 3C1A79Huayuan Technology CO.,LTD
 0022D3Hub-Tech
 6CAD3FHubbell Building Automation, Inc.
@@ -19168,6 +19189,7 @@ D0DA24IEEE Registration Authority
 5CAB22IEEE Registration Authority
 B8F453IEEE Registration Authority
 047B43IEEE Registration Authority
+0C45C6IEEE Registration Authority
 C85CE2IEEE Registration Authority
 5491AFIEEE Registration Authority
 90F421IEEE Registration Authority
@@ -20508,6 +20530,7 @@ D8365FIntelbras
 24FD0DIntelbras
 30E1F1Intelbras
 546CACIntelbras
+347A06Intelbras
 A06D09Intelcan Technosystems Inc.
 001925Intelicis Corporation
 002621InteliCloud Technology Inc.
@@ -23440,6 +23463,7 @@ DCFBB8Meizhou Guo Wei Electronics Co., Ltd
 00060CMelco Industries, Inc.
 D48DD9Meld Technology, Inc
 00CE39MeLE Technologies(Shenzhen)Co.,Ltd.
+58A505MeLE Technologies(Shenzhen)Co.,Ltd.
 E861BEMelec Inc.
 00E030MELITA INTERNATIONAL CORP.
 7CFE90Mellanox Technologies, Inc.
@@ -24649,6 +24673,7 @@ FCDBB3Murata Manufacturing Co., Ltd.
 80999BMurata Manufacturing Co., Ltd.
 E4CA5FMurata Manufacturing Co., Ltd.
 A437E6Murata Manufacturing Co., Ltd.
+C4BEAFMurata Manufacturing Co., Ltd.
 4CEB76Murrelektronik GmbH
 000F9EMurrelektronik GmbH
 00079DMusashi Co., Ltd.
@@ -26514,6 +26539,7 @@ AC9A22NXP Semiconductors
 006037NXP Semiconductors
 E05124NXP Semiconductors
 04CED8NXP Semiconductors Germany GmbH
+4868C6NXP Semiconductors Germany GmbH
 9C0213NXP Semiconductors Germany GmbH
 38B9AFNXP Semiconductors Taiwan Ltd.
 10EDC8NXP Semiconductors Taiwan Ltd.
@@ -28099,6 +28125,7 @@ B4174DPROJECT MONITOR INC
 00E066ProMax Systems, Inc.
 9CCE22PROMED Soest GmbH
 6CDC6APromethean Limited
+D0ABDDProMik GmbH
 00115EProMinent Dosiertechnik GmbH
 00E03BPROMINET CORPORATION
 001F1AProminvest
@@ -33259,6 +33286,7 @@ BC932ASilicon Laboratories
 F401CCSilicon Laboratories
 60D1D8Silicon Laboratories
 E4C218Silicon Laboratories
+4835B6Silicon Laboratories
 187A3ESilicon Laboratories
 70AC08Silicon Laboratories
 E0798DSilicon Laboratories
@@ -33393,6 +33421,7 @@ B89734Silicon Laboratories
 E0BF0BSilicon Laboratories
 2C0C88Silicon Laboratories
 00FD05Silicon Laboratories
+EC920ESilicon Laboratories
 00235FSilicon Micro Sensors GmbH
 486834Silicon Motion, Inc.
 002452Silicon Software GmbH
@@ -34123,6 +34152,7 @@ B89EA6SPBEC-MINING CO.LTD
 F42896SPECTO PAINEIS ELETRONICOS LTDA
 00A0D8SPECTRA - TEK
 BCC61ASPECTRA EMBEDDED SYSTEMS
+100628SPECTRA LOGIC
 0090A5SPECTRA LOGIC
 001254Spectra Technologies Holdings Company Ltd
 000035SPECTRAGRAPHICS CORPORATION
@@ -37270,6 +37300,7 @@ A01C87UNION MAN TECHNOLOGY CO.,LTD
 3C5765UNIONMAN TECHNOLOGY CO.,LTD
 4CD2FBUNIONMAN TECHNOLOGY CO.,LTD
 8C1ECFUNIONMAN TECHNOLOGY CO.,LTD
+84BE80UNIONMAN TECHNOLOGY CO.,LTD
 184F43UNIONMAN TECHNOLOGY CO.,LTD
 4C7B35UNIONMAN TECHNOLOGY CO.,LTD
 841A24UNIONMAN TECHNOLOGY CO.,LTD
