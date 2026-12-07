@@ -347,10 +347,13 @@ BC121FACCTON TECHNOLOGY CORPORATION
 D08E17ACCTON TECHNOLOGY CORPORATION
 1C4A3BACCTON TECHNOLOGY CORPORATION
 B46F78ACCTON TECHNOLOGY CORPORATION
+E8E65DACCTON TECHNOLOGY CORPORATION
 2C0369ACCTON TECHNOLOGY CORPORATION
 FC3D98ACCTON TECHNOLOGY CORPORATION
 CCDD28ACCTON TECHNOLOGY CORPORATION
 90D529ACCTON TECHNOLOGY CORPORATION
+6C001EACCTON TECHNOLOGY CORPORATION
+8454FDAccton Technology Corporation USA
 000E13Accu-Sort Systems inc.
 006095ACCU-TIME SYSTEMS, INC.
 307A57Accuenergy (CANADA) Inc
@@ -1279,6 +1282,8 @@ A4EF15AltoBeam Inc.
 D0A651AltoBeam Inc.
 C45878AltoBeam Inc.
 9887CCAltoBeam Inc.
+A88646AltoBeam Inc.
+541BE6AltoBeam Inc.
 60DC81AltoBeam Inc.
 4C37DEAltoBeam Inc.
 7CAADEAltoBeam Inc.
@@ -1337,6 +1342,7 @@ C0188CAltus Sistemas de Automação S.A.
 001306Always On Wireless
 000308AM Communications, Inc.
 C8412EAM Telecom co., Ltd.
+7059F3AM Telecom co., Ltd.
 40C8CBAM Telecom co., Ltd.
 60567DAM Telecom co., Ltd.
 0060D5AMADA CO., LTD
@@ -1429,6 +1435,7 @@ F0D2F1Amazon Technologies Inc.
 2824C9Amazon Technologies Inc.
 B4107AAmazon Technologies Inc.
 304D1FAmazon Technologies Inc.
+2C539DAmazon Technologies Inc.
 90395FAmazon Technologies Inc.
 AC416AAmazon Technologies Inc.
 28EF01Amazon Technologies Inc.
@@ -1478,6 +1485,7 @@ C4969FAmazon Technologies Inc.
 C8C9B2Amazon Technologies Inc.
 C00195Amazon Technologies Inc.
 680125Amazon Technologies Inc.
+0C93FDAmazon Technologies Inc.
 6813F3Amazon Technologies Inc.
 98CCF3Amazon Technologies Inc.
 7CEDC6Amazon Technologies Inc.
@@ -1768,6 +1776,7 @@ A0885EAnhui Xiangyao New Energy Technology Co., Ltd.
 E01E07Anite Telecoms  US. Inc
 0000FEAnnapolis Micro Systems, Inc.
 506245Annapurna labs
+B04C26Annapurna labs
 189677Annapurna labs
 308B23Annapurna labs
 28875FAnnapurna labs
@@ -2183,17 +2192,17 @@ B0BBA9Apple, Inc.
 380484Apple, Inc.
 4089C2Apple, Inc.
 0C2D71Apple, Inc.
-14B653Apple, Inc.
 98076AApple, Inc.
 98CAB5Apple, Inc.
 348296Apple, Inc.
 1832DEApple, Inc.
-ECE60EApple, Inc.
-404E9EApple, Inc.
+14B653Apple, Inc.
 441EB0Apple, Inc.
 0CFBCFApple, Inc.
 34E8CBApple, Inc.
 0CCE6BApple, Inc.
+ECE60EApple, Inc.
+404E9EApple, Inc.
 D40F9EApple, Inc.
 980DAFApple, Inc.
 DC6DBCApple, Inc.
@@ -3159,17 +3168,17 @@ F040D9Apple, Inc.
 E4C0FEApple, Inc.
 4835ABApple, Inc.
 FC9DD2Apple, Inc.
+E4013BApple, Inc.
+5851A3Apple, Inc.
 882C31Apple, Inc.
 208C0AApple, Inc.
 BC1827Apple, Inc.
-E4013BApple, Inc.
-5851A3Apple, Inc.
-8CF4F5Apple, Inc.
 482B75Apple, Inc.
 88039EApple, Inc.
 D440CFApple, Inc.
 449D76Apple, Inc.
 D40CFDApple, Inc.
+8CF4F5Apple, Inc.
 389CB2Apple, Inc.
 583653Apple, Inc.
 84D328Apple, Inc.
@@ -6231,14 +6240,14 @@ E8FDE8CeLa Link Corporation
 001ACCCelestial Semiconductor, Ltd
 B4DB91Celestica Platform and Cloud Solution Malaysia Sdn Bhd
 5857F0Celestica Platform and Cloud Solution Malaysia Sdn Bhd
-885A23Celestica Platform and Cloud Solution Malaysia Sdn Bhd
-946442Celestica Platform and Cloud Solution Malaysia Sdn Bhd
 34AD61Celestica Platform and Cloud Solution Malaysia Sdn Bhd
 DCDA4DCelestica Platform and Cloud Solution Malaysia Sdn Bhd
+885A23Celestica Platform and Cloud Solution Malaysia Sdn Bhd
+946442Celestica Platform and Cloud Solution Malaysia Sdn Bhd
 00E0ECCelestica Platform and Cloud Solution Malaysia Sdn Bhd
-D849BFCelestica Platform and Cloud Solution Malaysia Sdn Bhd
 64F64DCelestica Platform and Cloud Solution Malaysia Sdn Bhd
 5CAAA2Celestica Platform and Cloud Solution Malaysia Sdn Bhd
+D849BFCelestica Platform and Cloud Solution Malaysia Sdn Bhd
 0C48C6Celestica Platform and Cloud Solution Malaysia Sdn Bhd
 000169Celestix Networks Pte Ltd.
 001EC4Celio Corp
@@ -6402,6 +6411,7 @@ C02242Chauvet
 9CCD82CHENG UEI PRECISION INDUSTRY CO.,LTD
 E0F5CACHENG UEI PRECISION INDUSTRY CO.,LTD.
 00227EChengdu 30Kaitian Communication Industry Co.Ltd
+04C220Chengdu Ashining Technology Co.,Ltd.
 94F524Chengdu BeiZhongWangXin Technology Co.Ltd
 18E1DEChengdu ChipIntelli Technology Co., Ltd
 0019CDChengdu ethercom information technology Ltd.
@@ -6886,6 +6896,7 @@ A8469DCisco Meraki
 780F81Cisco Meraki
 08711CCisco Meraki
 1CE587Cisco Meraki
+18E4F3Cisco Meraki
 E0D3B4Cisco Meraki
 BCB1D3Cisco Meraki
 ACD31DCisco Meraki
@@ -6918,6 +6929,7 @@ E0CBBCCisco Meraki
 A04E8DCisco Meraki
 DCBBFACisco Meraki
 4870D4Cisco Meraki
+64FF06Cisco Meraki
 BC3340Cisco Meraki
 00841ECisco Meraki
 0C7BC8Cisco Meraki
@@ -7692,8 +7704,8 @@ D42B6FCisco Systems, Inc
 08638ACisco Systems, Inc
 3454EFCisco Systems, Inc
 60D178Cisco Systems, Inc
-50BA84Cisco Systems, Inc
 FC2120Cisco Systems, Inc
+50BA84Cisco Systems, Inc
 E43A85Cisco Systems, Inc
 BC8D1FCisco Systems, Inc
 68E59ECisco Systems, Inc
@@ -7963,11 +7975,11 @@ C834E5Cisco Systems, Inc
 D862CACisco Systems, Inc
 BCB30ECisco Systems, Inc
 681C52Cisco Systems, Inc
+DC5D89Cisco Systems, Inc
 740C2ECisco Systems, Inc
 406792Cisco Systems, Inc
-DC5D89Cisco Systems, Inc
-400999Cisco Systems, Inc
 C02897Cisco Systems, Inc
+400999Cisco Systems, Inc
 74DFB9Cisco Systems, Inc
 F0B8F7Cisco Systems, Inc
 F8C650Cisco Systems, Inc
@@ -8275,6 +8287,7 @@ BCEA2BCityCom GmbH
 708B78citygrow technology co., ltd
 14B6EBCJ intelligent technology LTD.
 883BDCCJ intelligent technology LTD.
+DCCD83CJ intelligent technology LTD.
 841DE8CJ intelligent technology LTD.
 008D4ECJSC NII STT
 30B346CJSC NORSI-TRANS
@@ -10973,6 +10986,7 @@ A01AE3Edgecore Americas Networking Corporation
 5C1783Edgecore Americas Networking Corporation
 C0C989Edgecore Americas Networking Corporation
 243408Edgecore Americas Networking Corporation
+585327Edgecore Americas Networking Corporation
 A827C8Edgecore Americas Networking Corporation
 7C8D9CEdgecore Americas Networking Corporation
 D4DC85Edgecore Americas Networking Corporation
@@ -11892,6 +11906,8 @@ DC0675Espressif Inc.
 10061CEspressif Inc.
 C88A7BEspressif Inc.
 90B339Espressif Inc.
+B44735Espressif Inc.
+AC0EABEspressif Inc.
 A0A3B3Espressif Inc.
 34987AEspressif Inc.
 B8D61AEspressif Inc.
@@ -12023,6 +12039,7 @@ E80690Espressif Inc.
 C8EA71Espressif Inc.
 F80C4EEspressif Inc.
 6C2FA0Espressif Inc.
+B44116Espressif Inc.
 C82E18Espressif Inc.
 E86BEAEspressif Inc.
 08D1F9Espressif Inc.
@@ -12103,6 +12120,7 @@ B03FD3Espressif Inc.
 ECD61BEspressif Inc.
 C8ED8BEspressif Inc.
 BC1926Espressif Inc.
+E8FB99Espressif Inc.
 24DCC3Espressif Inc.
 244CABEspressif Inc.
 70041DEspressif Inc.
@@ -12201,12 +12219,14 @@ D82332Espressif Systems (Singapore) Pte. Ltd
 6C3DD8Espressif Systems (Singapore) Pte. Ltd
 6CC4AFEspressif Systems (Singapore) Pte. Ltd
 A06025Espressif Systems (Singapore) Pte. Ltd
+84F03BEspressif Systems (Singapore) Pte. Ltd
 C8DA29Espressif Systems (Singapore) Pte. Ltd
 D09AAFEspressif Systems (Singapore) Pte. Ltd
 9C96D5Espressif Systems (Singapore) Pte. Ltd
 3C0D0DEspressif Systems (Singapore) Pte. Ltd
 5416A5Espressif Systems (Singapore) Pte. Ltd
 10A85BEspressif Systems (Singapore) Pte. Ltd
+E0C7DBEspressif Systems (Singapore) Pte. Ltd
 58B145Espressif Systems (Singapore) Pte. Ltd
 542B88Espressif Systems (Singapore) Pte. Ltd
 008014ESPRIT SYSTEMS
@@ -13610,6 +13630,7 @@ B80BDAGD Midea Air-Conditioning Equipment Co.,Ltd.
 E82281GD Midea Air-Conditioning Equipment Co.,Ltd.
 F8D554GD Midea Air-Conditioning Equipment Co.,Ltd.
 505E3AGD Midea Air-Conditioning Equipment Co.,Ltd.
+F800C6GD Midea Air-Conditioning Equipment Co.,Ltd.
 4435D3GD Midea Air-Conditioning Equipment Co.,Ltd.
 88F2BDGD Midea Air-Conditioning Equipment Co.,Ltd.
 AC93C4GD Midea Air-Conditioning Equipment Co.,Ltd.
@@ -14617,6 +14638,7 @@ B4DC09Guangzhou Dawei Communication Co.,Ltd
 000EB4GUANGZHOU GAOKE COMMUNICATIONS TECHNOLOGY CO.LTD.
 001D81GUANGZHOU GATEWAY ELECTRONICS CO., LTD
 E86EADGuangzhou Gizwits loT Technology Co.,Ltd
+B4FE40Guangzhou Haoyang Electronic Co., Ltd.
 044BFFGuangZhou Hedy Digital Technology Co., Ltd
 B8D06FGUANGZHOU HKUST FOK YING TUNG RESEARCH INSTITUTE
 B820E7Guangzhou Horizontal Information & Network Integration Co. Ltd
@@ -15034,6 +15056,7 @@ EC316DHansgrohe
 0025E3Hanshinit Inc.
 3039EBhanshow America Inc.
 087158HANSHOW TECHNOLOGY CO.,LTD.
+687746HANSHOW TECHNOLOGY CO.,LTD.
 788AFBHANSHOW TECHNOLOGY CO.,LTD.
 94FF34HANSHOW TECHNOLOGY CO.,LTD.
 1C7D51HANSHOW TECHNOLOGY CO.,LTD.
@@ -15162,6 +15185,7 @@ F4951BHefei Radio Communication Technology Co., Ltd
 C8AFE3Hefei Radio Communication Technology Co., Ltd
 304487Hefei Radio Communication Technology Co., Ltd
 C8059EHefei Symboltek Co.,Ltd
+34E2FCHegel Music System AS
 0011FBHeidelberg Engineering GmbH
 00065DHeidelberg Web Systems
 00017BHeidelberger Druckmaschinen AG
@@ -15422,6 +15446,7 @@ D8B1DEHewlett Packard Enterprise
 18D3CFHewlett Packard Enterprise
 0C12ADHewlett Packard Enterprise
 18DB88Hewlett Packard Enterprise
+74460DHewlett Packard Enterprise
 D06726Hewlett Packard Enterprise
 EC9B8BHewlett Packard Enterprise
 089734Hewlett Packard Enterprise
@@ -16398,8 +16423,10 @@ B8005BHuawei Device Co., Ltd.
 8CA229Huawei Device Co., Ltd.
 E0C0B4Huawei Device Co., Ltd.
 0C2FD1Huawei Device Co., Ltd.
-544387Huawei Device Co., Ltd.
 2CEB66Huawei Device Co., Ltd.
+544387Huawei Device Co., Ltd.
+40090CHuawei Device Co., Ltd.
+D49B0CHuawei Device Co., Ltd.
 E01F6AHuawei Device Co., Ltd.
 00566DHuawei Device Co., Ltd.
 90CC7AHuawei Device Co., Ltd.
@@ -16533,9 +16560,9 @@ DC8E6DHuawei Device Co., Ltd.
 80DACEHuawei Device Co., Ltd.
 C06194Huawei Device Co., Ltd.
 9CA118Huawei Device Co., Ltd.
+807039Huawei Device Co., Ltd.
 901C23Huawei Device Co., Ltd.
 3005C8Huawei Device Co., Ltd.
-807039Huawei Device Co., Ltd.
 74D6E5Huawei Device Co., Ltd.
 38396CHuawei Device Co., Ltd.
 5066E5Huawei Device Co., Ltd.
@@ -16666,6 +16693,8 @@ C42155Huawei Device Co., Ltd.
 F0B715Huawei Device Co., Ltd.
 2CF06AHuawei Device Co., Ltd.
 A8D601Huawei Device Co., Ltd.
+D0E775Huawei Device Co., Ltd.
+A4FCE7Huawei Device Co., Ltd.
 7C8931Huawei Device Co., Ltd.
 4825F3Huawei Device Co., Ltd.
 4831DBHuawei Device Co., Ltd.
@@ -16801,14 +16830,19 @@ A8F07CHuawei Device Co., Ltd.
 9C09CAHuawei Device Co., Ltd.
 5C8505Huawei Device Co., Ltd.
 406768Huawei Device Co., Ltd.
-804DCBHuawei Device Co., Ltd.
 8CA2F5Huawei Device Co., Ltd.
+804DCBHuawei Device Co., Ltd.
 FCC766Huawei Device Co., Ltd.
 58ABFBHuawei Device Co., Ltd.
 8467E8Huawei Device Co., Ltd.
 F0210EHuawei Device Co., Ltd.
 E04123Huawei Device Co., Ltd.
 341E64Huawei Device Co., Ltd.
+887460Huawei Device Co., Ltd.
+C8919DHuawei Device Co., Ltd.
+88B899Huawei Device Co., Ltd.
+A47AEBHuawei Device Co., Ltd.
+540E30Huawei Device Co., Ltd.
 D8B249Huawei Device Co., Ltd.
 C49D08Huawei Device Co., Ltd.
 686372Huawei Device Co., Ltd.
@@ -16943,10 +16977,11 @@ D8C960Huawei Device Co., Ltd.
 247755Huawei Device Co., Ltd.
 4CCBEAHuawei Device Co., Ltd.
 808426Huawei Device Co., Ltd.
-08F679Huawei Device Co., Ltd.
 4C64C9Huawei Device Co., Ltd.
 5025FEHuawei Device Co., Ltd.
 70BE8EHuawei Device Co., Ltd.
+08F679Huawei Device Co., Ltd.
+EC877CHuawei Device Co., Ltd.
 0022A1Huawei Symantec Technologies Co.,Ltd.
 64F81CHuawei Technologies Co., Ltd.
 E00630HUAWEI TECHNOLOGIES CO.,LTD
@@ -17232,9 +17267,9 @@ CC38E1HUAWEI TECHNOLOGIES CO.,LTD
 90C97EHUAWEI TECHNOLOGIES CO.,LTD
 6C028CHUAWEI TECHNOLOGIES CO.,LTD
 40EE6DHUAWEI TECHNOLOGIES CO.,LTD
+C4550DHUAWEI TECHNOLOGIES CO.,LTD
 BC36F7HUAWEI TECHNOLOGIES CO.,LTD
 E0150BHUAWEI TECHNOLOGIES CO.,LTD
-C4550DHUAWEI TECHNOLOGIES CO.,LTD
 4C48D4HUAWEI TECHNOLOGIES CO.,LTD
 8025D2HUAWEI TECHNOLOGIES CO.,LTD
 98C063HUAWEI TECHNOLOGIES CO.,LTD
@@ -18076,8 +18111,8 @@ C03E75HUAWEI TECHNOLOGIES CO.,LTD
 B4D1F6HUAWEI TECHNOLOGIES CO.,LTD
 542369HUAWEI TECHNOLOGIES CO.,LTD
 64876CHUAWEI TECHNOLOGIES CO.,LTD
-20FF0CHUAWEI TECHNOLOGIES CO.,LTD
 60BBEBHUAWEI TECHNOLOGIES CO.,LTD
+20FF0CHUAWEI TECHNOLOGIES CO.,LTD
 8C054DHUAWEI TECHNOLOGIES CO.,LTD
 80FF60HUAWEI TECHNOLOGIES CO.,LTD
 E4DB52HUAWEI TECHNOLOGIES CO.,LTD
@@ -18518,6 +18553,7 @@ CCAB2CHUMAX Co., Ltd.
 08EB74HUMAX Co., Ltd.
 2832C5HUMAX Co., Ltd.
 28255FHUMAX NETWORKS
+E4629BHUMAX NETWORKS
 BC9A8EHUMAX NETWORKS
 48E2ADHUMAX NETWORKS
 A840F8HUMAX NETWORKS
@@ -18826,8 +18862,8 @@ D4F63FIEA S.R.L.
 58D08FIEEE 1904.1 Working Group
 C4E032IEEE 1904.1 Working Group
 84D32AIEEE 1905.1
-0080C2IEEE 802.1 Working Group
 001E83IEEE 802.1 Working Group
+0080C2IEEE 802.1 Working Group
 000FACIEEE 802.11
 00120FIEEE 802.3 Working Group
 001B19IEEE I&M Society TC9
@@ -19016,6 +19052,7 @@ ECBA34IEEE Registration Authority
 CC827BIEEE Registration Authority
 4C81BEIEEE Registration Authority
 CCF722IEEE Registration Authority
+B0C593IEEE Registration Authority
 68DA73IEEE Registration Authority
 705A6FIEEE Registration Authority
 4C74A7IEEE Registration Authority
@@ -20753,6 +20790,7 @@ B4D8DEiota Computing, Inc.
 C40EB7IoTronix Technologies Sdn. Bhd.
 68D770IoTronix Technologies Sdn. Bhd.
 94376CIoTronix Technologies Sdn. Bhd.
+A439A2IoTronix Technologies Sdn. Bhd.
 247260IOTTECH Corp
 00D082IOWAVE INC.
 7CDD20IOXOS Technologies S.A.
@@ -21460,8 +21498,8 @@ FC3342Juniper Networks
 B41678Juniper Networks
 5C3977Juniper Networks
 9CF9A1Juniper Networks
-0035A9Juniper Networks
 8CD121Juniper Networks
+0035A9Juniper Networks
 3C6F75Juniper Networks
 585016Juniper Networks
 C81337Juniper Networks
@@ -22900,7 +22938,6 @@ F81D93Longdhua(Beijing) Controls Technology Co.,Ltd
 140020LongSung Technology (Shanghai) Co.,Ltd.
 C8A913Lontium Semiconductor Corporation
 803BF6LOOK EASY INTERNATIONAL LIMITED
-002360Lookit Technology Co., Ltd
 001B6CLookX Digital Media BV
 64A444Loongson Technology Corporation Limited
 0050C6LOOP TELECOMMUNICATION INTERNATIONAL, INC.
@@ -23519,6 +23556,9 @@ F0BC50Mellanox Technologies, Inc.
 D4E13CMellanox Technologies, Inc.
 60A614Mellanox Technologies, Inc.
 40FDA5Mellanox Technologies, Inc.
+38300AMellanox Technologies, Inc.
+A8DC0FMellanox Technologies, Inc.
+40DAF5Mellanox Technologies, Inc.
 B8599FMellanox Technologies, Inc.
 3825F3Mellanox Technologies, Inc.
 90E317Mellanox Technologies, Inc.
@@ -23553,6 +23593,7 @@ F4204DMellanox Technologies, Inc.
 38C22DMellanox Technologies, Inc.
 C84AF0Mellanox Technologies, Inc.
 2CB509Mellanox Technologies, Inc.
+54A2C2Mellanox Technologies, Inc.
 A05E6BMELPER Co., Ltd.
 8497B8Memjet Inc.
 EC9327MEMMERT GmbH + Co. KG
@@ -23762,6 +23803,7 @@ D8BBC1Micro-Star INTL CO., LTD.
 2CF05DMicro-Star INTL CO., LTD.
 D843AEMicro-Star INTL CO., LTD.
 345A60Micro-Star INTL CO., LTD.
+5C2D4AMicro-Star INTL CO., LTD.
 006092MICRO/SYS, INC.
 001EFDMicrobit 2.0 AB
 0040FAMICROBOARDS, INC.
@@ -24967,6 +25009,7 @@ A41242NEC Platforms, Ltd.
 F8B797NEC Platforms, Ltd.
 106682NEC Platforms, Ltd.
 343839NEC Platforms, Ltd.
+488412NEC Platforms, Ltd.
 1CB17FNEC Platforms, Ltd.
 001B8BNEC Platforms, Ltd.
 549B49NEC Platforms, Ltd.
@@ -27579,6 +27622,7 @@ A46D33Phyplus Technology (Shanghai) Co., Ltd
 BC1469Phyplus Technology (Shanghai) Co., Ltd
 E8B527Phyplus Technology (Shanghai) Co., Ltd
 60D877Phyplus Technology (Shanghai) Co., Ltd
+5CF616Phyplus Technology (Shanghai) Co., Ltd
 D052A8Physical Graph Corporation
 F46FA4Physik Instrumente GmbH & Co. KG
 40BD9EPhysio-Control, Inc
@@ -28343,6 +28387,7 @@ C816BDQingdao Hisense Communications Co.,Ltd.
 64AEF1Qingdao Hisense Electronics Co.,Ltd.
 08BA5FQingdao Hisense Electronics Co.,Ltd.
 C42C4FQingdao Hisense Mobile Communication Technology Co,Ltd
+240E1FQingdao Hisense Mobile Communication Technology Co.,Ltd
 C80A35Qingdao Hisense Smart Life Technology Co., Ltd
 10B232Qingdao Intelligent&Precise Electronics Co.,Ltd.
 E85177Qingdao Intelligent&Precise Electronics Co.,Ltd.
@@ -28562,6 +28607,7 @@ BC2A33Quectel Wireless Solutions Co.,Ltd.
 3C227FQuectel Wireless Solutions Co.,Ltd.
 5037CDQuectel Wireless Solutions Co.,Ltd.
 5830ACQuectel Wireless Solutions Co.,Ltd.
+A47258Quectel Wireless Solutions Co.,Ltd.
 546503Quectel Wireless Solutions Co.,Ltd.
 80FBF0Quectel Wireless Solutions Co.,Ltd.
 90BDE6Quectel Wireless Solutions Co.,Ltd.
@@ -29495,6 +29541,7 @@ FC599FRuijie Networks Co.,LTD
 105F02Ruijie Networks Co.,LTD
 7408AARuijie Networks Co.,LTD
 8CDD30Ruijie Networks Co.,LTD
+CCDF02Ruijie Networks Co.,LTD
 14144BRuijie Networks Co.,LTD
 4881D4Ruijie Networks Co.,LTD
 28D0F5Ruijie Networks Co.,LTD
@@ -30135,10 +30182,10 @@ F400A2Samsung Electronics Co.,Ltd
 3C2983Samsung Electronics Co.,Ltd
 34F084Samsung Electronics Co.,Ltd
 FC6E83Samsung Electronics Co.,Ltd
-18B83DSamsung Electronics Co.,Ltd
 D42CA6Samsung Electronics Co.,Ltd
 808943Samsung Electronics Co.,Ltd
 6456B5Samsung Electronics Co.,Ltd
+18B83DSamsung Electronics Co.,Ltd
 1C3576Samsung Electronics Co.,Ltd
 202680Samsung Electronics Co.,Ltd
 FC936BSamsung Electronics Co.,Ltd
@@ -31710,11 +31757,13 @@ E4671ESHEN ZHEN NUO XIN CHENG TECHNOLOGY co., Ltd.
 9CBB98Shen Zhen RND Electronic Co.,LTD
 A8F038SHEN ZHEN SHI JIN HUA TAI ELECTRONICS CO.,LTD
 FC58FAShen Zhen Shi Xin Zhong Xin Technology Co.,Ltd.
+E86301SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 8C0528SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 0C8509SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 BC6C96SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 50DA9ESHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 809FE4SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
+5838DCSHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 8C44BBSHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 74DDF0SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 186FA7SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
@@ -31785,27 +31834,27 @@ A43F51Shenzhen Benew Technology  Co.,Ltd.
 0C8C24SHENZHEN BILIAN ELECTRONIC CO.，LTD
 94BA06SHENZHEN BILIAN ELECTRONIC CO.，LTD
 F8F6B7SHENZHEN BILIAN ELECTRONIC CO.，LTD
-6CD552SHENZHEN BILIAN ELECTRONIC CO.，LTD
 CC641ASHENZHEN BILIAN ELECTRONIC CO.，LTD
 145D34SHENZHEN BILIAN ELECTRONIC CO.，LTD
+6CD552SHENZHEN BILIAN ELECTRONIC CO.，LTD
 10A4BESHENZHEN BILIAN ELECTRONIC CO.，LTD
 380146SHENZHEN BILIAN ELECTRONIC CO.，LTD
 28F366SHENZHEN BILIAN ELECTRONIC CO.，LTD
 E0B94DSHENZHEN BILIAN ELECTRONIC CO.，LTD
 A09F10SHENZHEN BILIAN ELECTRONIC CO.，LTD
 387ACCSHENZHEN BILIAN ELECTRONIC CO.，LTD
-84FC14SHENZHEN BILIAN ELECTRONIC CO.，LTD
-140A02SHENZHEN BILIAN ELECTRONIC CO.，LTD
 FC376DSHENZHEN BILIAN ELECTRONIC CO.，LTD
 44334CSHENZHEN BILIAN ELECTRONIC CO.，LTD
 ACA213SHENZHEN BILIAN ELECTRONIC CO.，LTD
 3C3300SHENZHEN BILIAN ELECTRONIC CO.，LTD
-146B9CSHENZHEN BILIAN ELECTRONIC CO.，LTD
 74EE2ASHENZHEN BILIAN ELECTRONIC CO.，LTD
 7CA7B0SHENZHEN BILIAN ELECTRONIC CO.，LTD
 0CCF89SHENZHEN BILIAN ELECTRONIC CO.，LTD
 F0C814SHENZHEN BILIAN ELECTRONIC CO.，LTD
 C43CB0SHENZHEN BILIAN ELECTRONIC CO.，LTD
+84FC14SHENZHEN BILIAN ELECTRONIC CO.，LTD
+140A02SHENZHEN BILIAN ELECTRONIC CO.，LTD
+146B9CSHENZHEN BILIAN ELECTRONIC CO.，LTD
 347DE4SHENZHEN BILIAN ELECTRONIC CO.，LTD
 60FB00SHENZHEN BILIAN ELECTRONIC CO.，LTD
 A8B58ESHENZHEN BILIAN ELECTRONIC CO.，LTD
@@ -31814,14 +31863,14 @@ A8B58ESHENZHEN BILIAN ELECTRONIC CO.，LTD
 9803CFSHENZHEN BILIAN ELECTRONIC CO.，LTD
 C8FE0FSHENZHEN BILIAN ELECTRONIC CO.，LTD
 4401BBSHENZHEN BILIAN ELECTRONIC CO.，LTD
+54EF33SHENZHEN BILIAN ELECTRONIC CO.，LTD
+307BC9SHENZHEN BILIAN ELECTRONIC CO.，LTD
 B46DC2SHENZHEN BILIAN ELECTRONIC CO.，LTD
 782288SHENZHEN BILIAN ELECTRONIC CO.，LTD
 FC23CDSHENZHEN BILIAN ELECTRONIC CO.，LTD
 88492DSHENZHEN BILIAN ELECTRONIC CO.，LTD
 08EA40SHENZHEN BILIAN ELECTRONIC CO.，LTD
 EC3DFDSHENZHEN BILIAN ELECTRONIC CO.，LTD
-54EF33SHENZHEN BILIAN ELECTRONIC CO.，LTD
-307BC9SHENZHEN BILIAN ELECTRONIC CO.，LTD
 CCB3ABshenzhen Biocare Bio-Medical Equipment Co.,Ltd.
 50AF73Shenzhen Bitland Information Technology Co., Ltd.
 DC56E6Shenzhen Bococom Technology Co.,LTD
@@ -31982,6 +32031,7 @@ D48304SHENZHEN FAST TECHNOLOGIES CO.,LTD
 947F1DShenzhen Fastrain Technology Co., Ltd.
 789F38Shenzhen Feasycom Co., Ltd
 20988EShenzhen Feasycom Co., Ltd
+C43CE7Shenzhen Feasycom Co., Ltd
 DC0D30Shenzhen Feasycom Technology Co., Ltd.
 342003Shenzhen Feitengyun Technology Co.,LTD
 ACB1EESHENZHEN FENDA TECHNOLOGY CO., LTD
@@ -32145,6 +32195,7 @@ C8EDFCShenzhen Ideaform Industrial Product Design Co., Ltd
 10BA1ASHENZHEN IK WORLD Technology Co., Ltd
 700FC7SHENZHEN IKINLOOP TECHNOLOGY CO.,LTD.
 A4B256Shenzhen Incar Technology Co., Ltd.
+B81FD6Shenzhen Inovance Technology Co.,Ltd
 5CE753Shenzhen Intellirocks Tech. Co. Ltd.
 D41368Shenzhen Intellirocks Tech. Co. Ltd.
 E02A25Shenzhen Intellirocks Tech. Co. Ltd.
@@ -32494,6 +32545,7 @@ BC9D4EShenzhen Skyworth Digital  Technology  CO., Ltd
 18EBD4Shenzhen Skyworth Digital  Technology  CO., Ltd
 D0458DShenzhen Skyworth Digital  Technology  CO., Ltd
 509FB9Shenzhen Skyworth Digital  Technology  CO., Ltd
+54C27DShenzhen Skyworth Digital  Technology  CO., Ltd
 F09008Shenzhen Skyworth Digital  Technology  CO., Ltd
 B09738Shenzhen Skyworth Digital  Technology  CO., Ltd
 F8B8B4Shenzhen Skyworth Digital  Technology  CO., Ltd
@@ -32806,6 +32858,7 @@ B41D2BShenzhen YOUHUA Technology Co., Ltd
 7C7630Shenzhen YOUHUA Technology Co., Ltd
 00BD82Shenzhen YOUHUA Technology Co., Ltd
 4CB8B5Shenzhen YOUHUA Technology Co., Ltd
+8077D0Shenzhen YOUHUA Technology Co., Ltd
 C07C90Shenzhen YOUHUA Technology Co., Ltd
 60030CShenzhen YOUHUA Technology Co., Ltd
 E06A05Shenzhen YOUHUA Technology Co., Ltd
@@ -32844,6 +32897,7 @@ A05394Shenzhen zediel co., Ltd.
 60470AShenzhen Zenith Intelligent Technology Co., Ltd.
 E43A6EShenzhen Zeroone Technology CO.,LTD
 2C67FBShenZhen Zhengjili Electronics Co., LTD
+002360SHENZHEN ZHEREN TECHNOLOGY CO., LTD.
 F85E3CSHENZHEN ZHIBOTONG ELECTRONICS CO.,LTD
 78A351SHENZHEN ZHIBOTONG ELECTRONICS CO.,LTD
 D43B8AShenzhen Zhide technology Co., LTD
@@ -34341,6 +34395,7 @@ C8208EStoragedata
 001519StoreAge Networking Technologies
 00C03FSTORES AUTOMATED SYSTEMS, INC.
 001852StorLink Semiconductors, Inc.
+64AFEDStorMagic Ltd
 000DB4Stormshield
 882E5AstorONE
 486FD2StorSimple Inc
@@ -34653,6 +34708,7 @@ F8F7FFSYN-TECH SYSTEMS INC
 00336CSynapSense Corporation
 60F8F2Synaptec
 40498ASynapticon GmbH
+7C7A0BSynaptics Incorporated.
 90CC24Synaptics, Inc
 80015CSynaptics, Inc
 B402F2Synaptics, Inc
@@ -35778,8 +35834,8 @@ F8916FTexas Instruments
 6C1AEATexas Instruments
 684406Texas Instruments
 DC1B48Texas Instruments
-942AD6Texas Instruments
 E095B3Texas Instruments
+942AD6Texas Instruments
 D4E95ETexas Instruments
 90CEB8Texas Instruments
 B4BC7CTexas Instruments
@@ -35856,13 +35912,13 @@ A4B0F5Texas Instruments
 E45D39Texas Instruments
 D81D13Texas Instruments
 8CD066Texas Instruments
-50EEB5Texas Instruments
 D8F02FTexas Instruments
 D81BF4Texas Instruments
 1814F4Texas Instruments
+50EEB5Texas Instruments
+10DBA2Texas Instruments
 14BBCCTexas Instruments
 6046D4Texas Instruments
-10DBA2Texas Instruments
 CCB54CTexas Instruments
 74A58CTexas Instruments
 3CE002Texas Instruments
@@ -35945,10 +36001,10 @@ A861ECTexas Instruments
 746A84Texas Instruments
 8099CFTexas Instruments
 0CFEE5Texas Instruments
-BC192FTexas Instruments
-649EF1Texas Instruments
 B82227Texas Instruments
 C44E5DTexas Instruments
+BC192FTexas Instruments
+649EF1Texas Instruments
 407912Texas Instruments
 58A15FTexas Instruments
 10CABFTexas Instruments
@@ -36510,6 +36566,8 @@ B8FBB3TP-Link Systems Inc.
 54D299TP-Link Systems Inc.
 D02791TP-Link Systems Inc.
 34B126TP-Link Systems Inc.
+1CF3A3TP-Link Systems Inc.
+54EB06TP-Link Systems Inc.
 306893TP-Link Systems Inc.
 EC750CTP-Link Systems Inc.
 98BA5FTP-Link Systems Inc.
@@ -36521,6 +36579,7 @@ E0280ATP-Link Systems Inc.
 6C4CBCTP-Link Systems Inc.
 B4C0C3TP-Link Systems Inc.
 60156FTP-Link Systems Inc.
+B0D4E6TP-Link Systems Inc.
 04C845TP-Link Systems Inc.
 782051TP-Link Systems Inc.
 B45BD1TP-Link Systems Inc.
@@ -36533,6 +36592,7 @@ D8F12ETP-Link Systems Inc.
 20E15DTP-Link Systems Inc.
 901F94TP-Link Systems Inc.
 BCD849TP-Link Systems Inc.
+34BCC3TP-Link Systems Inc.
 BC071DTP-Link Systems Inc.
 3C6AD2TP-Link Systems Inc.
 A82948TP-Link Systems Inc.
@@ -37046,6 +37106,7 @@ B8F44Fu-blox AG
 6009C3u-blox AG
 CCF957u-blox AG
 80A197u-blox AG
+28C50Au-blox AG
 5464DEu-blox AG
 90F861u-blox AG
 0011E0U-MEDIA Communications, Inc.
@@ -37310,6 +37371,7 @@ A0FDD9UNIONMAN TECHNOLOGY CO.,LTD
 F02178UNIONMAN TECHNOLOGY CO.,LTD
 E8122DUNIONMAN TECHNOLOGY CO.,LTD
 089C74UNIONMAN TECHNOLOGY CO.,LTD
+208D04UNIONMAN TECHNOLOGY CO.,LTD
 84D9C8Unipattern Co.,
 002111Uniphone Inc.
 0024F2Uniphone Telecommunication Co., Ltd.
@@ -39172,6 +39234,7 @@ D8EDA8Xiaomi Communications Co Ltd
 3007EBXiaomi Communications Co Ltd
 D4D96AXiaomi Communications Co Ltd
 50EEF8Xiaomi Communications Co Ltd
+54C71EXiaomi Communications Co Ltd
 A4CCB3Xiaomi Communications Co Ltd
 2CFE4FXiaomi Communications Co Ltd
 F8710CXiaomi Communications Co Ltd
@@ -39218,6 +39281,8 @@ A86A86Xiaomi Communications Co Ltd
 84AEDEXiaomi Communications Co Ltd
 FCC17DXiaomi Communications Co Ltd
 343932Xiaomi Communications Co Ltd
+DC3297Xiaomi Communications Co Ltd
+80878FXiaomi Communications Co Ltd
 FCA9F5Xiaomi Communications Co Ltd
 902AEEXiaomi Communications Co Ltd
 E4BCAAXiaomi Communications Co Ltd
@@ -39779,6 +39844,7 @@ C0395AZhejiang Dahua Technology Co., Ltd.
 B44C3BZhejiang Dahua Technology Co., Ltd.
 3CEF8CZhejiang Dahua Technology Co., Ltd.
 407AA4ZHEJIANG DAHUA TECHNOLOGYCO.,LTD
+401233ZHEJIANG DAHUA TECHNOLOGYCO.,LTD
 F8CE07ZHEJIANG DAHUA TECHNOLOGYCO.,LTD
 4C99E8ZHEJIANG DAHUA TECHNOLOGYCO.,LTD
 30DDAAZHEJIANG DAHUA TECHNOLOGYCO.,LTD
@@ -40503,6 +40569,7 @@ F80DA9Zyxel Communications Corporation
 6C4F89Zyxel Communications Corporation
 301577Zyxel Communications Corporation
 88F3D5Zyxel Communications Corporation
+902F46Zyxel Communications Corporation
 F44D5CZyxel Communications Corporation
 78C57DZyxel Communications Corporation
 D43DF3Zyxel Communications Corporation
