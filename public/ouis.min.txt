@@ -4733,6 +4733,7 @@ FC55DCBaltic Latvian Universal Electronics LLC
 08004ABANYAN SYSTEMS INC.
 002192Baoding Galaxy Electronic Technology  Co.,Ltd
 780AC7Baofeng TV Co., Ltd.
+C0BAEDBaovix Technology Co.,Ltd
 DC48B2Baraja Pty. Ltd.
 1880CEBarberry Solutions Ltd
 000063BARCO CONTROL ROOMS GMBH
@@ -5116,6 +5117,8 @@ E4FE43
 CC033D
 709751
 7C0CF1
+AC6F73
+3CEF59
 88DA33Beijing Xiaoyuer Network Technology Co., Ltd
 C0B713Beijing Xiaoyuer Technology Co. Ltd.
 001812Beijing Xinwei Telecom Technology Co., Ltd.
@@ -5534,6 +5537,7 @@ F83CBFBOTATO ELECTRONICS SDN BHD
 B4C2E0Bouffalo Lab (Nanjing) Co., Ltd.
 FC13F0
 C890A8
+64B640
 B40ECF
 ACD829
 7C3E82
@@ -5687,6 +5691,7 @@ C0B550
 001229BroadEasy Technologies Co.,Ltd
 4C9E6CBROADEX TECHNOLOGIES CO.LTD
 000298Broadframe Corporation
+244B56BroadLink (Hangzhou) Technology Co., Ltd.
 B4430DBroadlink Pty Ltd
 00D072BROADLOGIC
 0004A8Broadmax Technologies, Inc.
@@ -6505,6 +6510,7 @@ A84FA4
 B0AC82
 907ADA
 AC8E63
+E868EC
 C88AD8
 5C8AAE
 BC2B02
@@ -6660,6 +6666,7 @@ FC8E5B
 001381CHIPS & Systems, Inc.
 345CF3Chipsea Technologies (Shenzhen) Corp.
 08B8D0
+487E6A
 8822B2
 F88FC8
 241651
@@ -6848,6 +6855,7 @@ A08966
 C051F3
 04D688
 A09C19
+4C5A40
 6063F9Ciholas, Inc.
 84DDB7Cilag GmbH International
 000F04cim-usa inc
@@ -7221,6 +7229,7 @@ C44B31
 2CA2E5
 ACD400
 6815E4
+98C400
 CCD342
 18F935
 588B1C
@@ -7464,6 +7473,7 @@ F45BB4
 0C72FB
 DCEAD8
 DCAB39
+90972E
 D0DC2C
 087B87
 C47EE0
@@ -7982,6 +7992,7 @@ C02897
 400999
 74DFB9
 F0B8F7
+E038B0
 F8C650
 60B9C0
 8C9461
@@ -8245,6 +8256,7 @@ E4135C
 1C84A6
 1C2226
 F48974
+08A7E9
 001D7ECisco-Linksys, LLC
 0014BF
 48F8B3
@@ -10856,6 +10868,7 @@ A87116Earda Technologies co Ltd
 485C2C
 F09602
 D49FF9
+D433C4
 B02EBA
 8842D0
 68B9C2
@@ -12216,6 +12229,7 @@ ACA26A
 20E5A4
 B4FEB5
 D82332
+F8424A
 6C3DD8
 6CC4AF
 A06025
@@ -12229,6 +12243,7 @@ D09AAF
 E0C7DB
 58B145
 542B88
+FCDC55
 008014ESPRIT SYSTEMS
 00019EESS Technology, Inc.
 F0EC39Essec
@@ -14160,6 +14175,7 @@ B0D5FB
 4C80FB
 7C19E3
 94FC9A
+68F017
 BCDF58
 0CC413
 1C53F9
@@ -14200,6 +14216,7 @@ A47733
 34DDCC
 A0B15C
 941DD4
+38EEC4
 B8B2EBGoogol Technology (HK) Limited
 6472D8GooWi Technology Co.,Limited
 EC8306GooWi Wireless Technology Co., Limited
@@ -14347,6 +14364,7 @@ C8BBB4
 7C013E
 8C2AC1
 089B27
+284747
 389B73
 907ABE
 CC6146
@@ -14862,6 +14880,7 @@ A4FB8DHangzhou Dunchong Technology Co.Ltd
 EC97E0
 F47018
 FC2422
+0853B1
 38F25D
 78C1AE
 588FCF
@@ -20992,6 +21011,7 @@ F82F6A
 6CA31E
 68F62B
 04B5C1
+0CF370
 C89D6D
 00C711
 947918
@@ -21046,6 +21066,7 @@ E09F2AIton Technology Corp.
 2C784C
 10A562
 703E97
+E0C71B
 DC2C26Iton Technology Limited
 BC14EFITON Technology Limited
 0006DAITRAN Communications Ltd.
@@ -22802,6 +22823,7 @@ C8FF28
 2016D8
 E8617E
 18CF5E
+8C1A47
 B81EA4
 940853
 E4AAEA
@@ -23824,6 +23846,7 @@ D8478F
 803428
 0C025B
 14A07D
+50A3D5
 44B7D0
 5410EC
 0004A3
@@ -24434,6 +24457,7 @@ E89120
 B83446
 90B141
 504472
+4458E4
 FCB9DF
 A0465A
 3009C0
@@ -24519,6 +24543,7 @@ E0A366
 4CE4B6
 20AB53
 2C1719
+A8D88D
 C89F0C
 ECED73
 68871C
@@ -24837,6 +24862,7 @@ E04E7A
 0C3D5E
 9C7F64
 10A71A
+F807AF
 701988
 C817F5
 546C50
@@ -24855,6 +24881,7 @@ E466E5
 943F68
 F0EAE1
 4860CB
+5802E6
 34F890
 F4472ANanjing Rousing Sci. and Tech. Industrial Co., Ltd
 6C8366Nanjing SAC Power Grid Automation Co., Ltd.
@@ -26523,6 +26550,7 @@ A8E539
 B47947Nutanix
 506B8D
 E01995
+64BB8FNUU, Inc.
 7CF429NUUO Inc.
 001308Nuvera Fuel Cells
 5C6984NUVICO
@@ -29392,6 +29420,7 @@ D4CA6D
 744D28
 CC2DE0
 38327A
+24D976
 000345Routrek Networks Corporation
 000666Roving Networks
 BC28D6Rowley Associates Limited
@@ -29845,6 +29874,8 @@ F40595
 8C10D4
 2C2B86
 BC47D6
+EC1BF1
+8CD689
 08D59D
 589043
 907282
@@ -30188,6 +30219,7 @@ D42CA6
 18B83D
 1C3576
 202680
+A803CC
 FC936B
 7C752D
 84EEE4
@@ -30904,6 +30936,7 @@ F0E426
 94B43A
 687DAC
 20CC73
+F0524D
 0023C2SAMSUNG Electronics. Co. LTD
 C8418ASamsung Electronics.,LTD
 8CB0E9
@@ -31642,8 +31675,10 @@ E47DEBShanghai Notion Information Technology CO.,LTD.
 7C992EShanghai Notion lnformatio Technology Co.,Ltd.
 241B13Shanghai Nutshell Electronic Co., Ltd.
 0026E7Shanghai ONLAN Communication Tech. Co., Ltd.
+183690Shanghai Panelmate Electronics Co.,Ltd
 F415FDShanghai Pateo Electronic Equipment Manufacturing Co., Ltd.
 78EC22Shanghai Qihui Telecom Technology Co., LTD
+84C976Shanghai Qinyun Electronic Technology Co., Ltd.
 B06563Shanghai Railway Communication Factory
 2036D7Shanghai Reacheng  Communication Technology Co.,Ltd
 801967Shanghai Reallytek Information Technology  Co.,Ltd
@@ -32108,6 +32143,7 @@ B47C29Shenzhen Guzidi Technology Co.,Ltd
 4CB008Shenzhen Gwelltimes Technology Co.,Ltd
 405EE1Shenzhen H&T Intelligent Control Co.,Ltd.
 AC3019Shenzhen Hailingwei Electronics Co., Ltd.
+90A25DShenzhen Hailingwei Electronics Co.,Ltd
 6C5A34Shenzhen Haitianxiong Electronic Co., Ltd.
 00214BShenzhen HAMP Science & Technology Co.,Ltd
 4CBC42Shenzhen Hangsheng Electronics Co.,Ltd.
@@ -33089,6 +33125,7 @@ CC6D55
 AC017A
 E86E3E
 8800C6
+B0F3D3
 F86691
 645234
 44D506
@@ -33163,6 +33200,7 @@ C01B23
 187532
 9C9C40
 B03F70
+E82FC6
 0023C9Sichuan Tianyi Information Science & Technology Stock CO.,LTD
 48A73CSichuan tianyi kanghe communications co., LTD
 18AACA
@@ -33632,6 +33670,7 @@ C03E0F
 7C4CA5
 BC85D0
 140805
+6C4A68
 C46026
 00A388
 C0A36E
@@ -33655,6 +33694,7 @@ B4BA9D
 3C8994
 A0BDCD
 2047ED
+D89E81
 C8965A
 C8DE41
 D452EE
@@ -35290,6 +35330,7 @@ C4A451
 088620
 90CBA3
 148F34
+248910
 409A30
 503CCA
 F0C745
@@ -36270,6 +36311,7 @@ C87765
 080032TIGAN INCORPORATED
 7C6B52Tigaro Wireless
 001713Tiger NetCom
+340F66TigerByte Cyber Inc.
 001793Tigi Corporation
 04C05BTigo Energy
 0013D6TII NETWORK TECHNOLOGIES, INC.
@@ -37362,6 +37404,7 @@ A01C87
 4CD2FB
 8C1ECF
 84BE80
+FCA23A
 184F43
 4C7B35
 841A24
@@ -38543,7 +38586,6 @@ D0E40BWearable Inc.
 004078WEARNES AUTOMATION PTE LTD
 4054E4Wearsafe Labs Inc
 0016BAWEATHERNEWS INC.
-340F66Web Sensing LLC
 6CAF15Webasto SE
 F499ACWEBER Schraubautomaten GmbH
 70918FWeber-Stephen Products LLC
@@ -38601,6 +38643,7 @@ A8EAE4Weiser
 0018ECWelding Technology Corporation
 4C26E7Welgate Co., Ltd.
 6C108BWeLink Communications
+044BC5Welink Robotics Technology (Shenzhen) Co., Ltd.
 002205WeLink Solutions, Inc.
 001E4DWelkin Sciences, LLC
 0009F3WELL Communication Corp.
@@ -39043,6 +39086,7 @@ D8E743Wush, Inc
 E43FA2Wuxi DSP Technologies Inc.
 14AB56WUXI FUNIDE DIGITAL CO.,LTD
 E85540
+745F12
 988744Wuxi Hongda Science and Technology Co.,LTD
 7C7176Wuxi iData Technology Company Ltd.
 005218Wuxi Keboda Electron Co.Ltd
